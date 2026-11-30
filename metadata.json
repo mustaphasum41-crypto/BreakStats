@@ -1,0 +1,6 @@
+{
+  "name": "BreakDesk",
+  "description": "Office SME break scheduling and real-time 3rd & 4th floor capacity management dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
